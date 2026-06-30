@@ -1,0 +1,6 @@
+{
+  "name": "LifeGuard AI",
+  "description": "An autonomous AI safety companion and crisis triage planner that calculates stability indexes, captures natural language schedules, and formulates emergency timetables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
